@@ -5,7 +5,6 @@
 [![Last commit](https://img.shields.io/github/last-commit/OpenIdentityPlatform/OpenICF.Net.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net/commits/master)
 [![License](https://img.shields.io/badge/license-CDDL-blue.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net/blob/master/LICENSE.md)
 [![Downloads](https://img.shields.io/github/downloads/OpenIdentityPlatform/OpenICF.Net/total.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net/releases)
-[![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/OpenIdentityPlatform/OpenIDM)
 [![Top language](https://img.shields.io/github/languages/top/OpenIdentityPlatform/OpenICF.Net.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net)
 [![Code size in bytes](https://img.shields.io/github/languages/code-size/OpenIdentityPlatform/OpenICF.Net.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net)
 
