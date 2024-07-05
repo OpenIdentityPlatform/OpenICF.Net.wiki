@@ -1,2 +1,2 @@
-[[Installing and Configuring a .NET Connector Server]]
-[[PowerShell Connector]]
+# [[Installing and Configuring a .NET Connector Server]]
+# [[PowerShell Connector]]
