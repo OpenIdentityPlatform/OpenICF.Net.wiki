@@ -9,3 +9,5 @@
 [![Code size in bytes](https://img.shields.io/github/languages/code-size/OpenIdentityPlatform/OpenICF.Net.svg)](https://github.com/OpenIdentityPlatform/OpenICF.Net)
 
 OpenICF.Net (Open Identity Connectors .Net Framework) is built to help drive development of Connectors. Connectors provide a consistent generic layer between applications and target resources.
+
+[![Sponsors](https://opencollective.com/OpenIDM/sponsors.svg?width=891)](https://opencollective.com/OpenIDM)
